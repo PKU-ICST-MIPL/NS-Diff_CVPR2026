@@ -1,0 +1,19 @@
+assets
+ckpts
+docs
+opensora.egg-info
+samples
+saved_policies
+TensorNVMe
+tests
+eval
+paper
+outputs
+# 忽略所有目录下的 __pycache__ 文件夹
+**/__pycache__/
+
+# 忽略所有的 .pyc, .pyo, .pyd 文件（可选，双重保险）
+*.py[cod]
+
+README_with_ucf.md
+ucf_2048.txt
